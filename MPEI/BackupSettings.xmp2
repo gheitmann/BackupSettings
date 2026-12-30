@@ -13,21 +13,21 @@
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
               <Param1 />
               <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\BackupSettings\BackupSettingsMP\BackupSettingsMP\bin\Release\BackupSettingsMP.dll</LocalFileName>
+              <LocalFileName>_build\BackupSettingsMP.dll</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{3d124a81-3ac7-4ea8-bc9d-cc7269a5d00f}-BackupSettingsMP.dll</ZipFileName>
               <DestinationFilename>%Plugins%\process\BackupSettingsMP.dll</DestinationFilename>
             </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="PlatformTarget_x86">
               <Param1 />
               <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\BackupSettings\BackupSettingsMP.exe\BackupSettingsMP.exe\bin\x86\Release\BackupSettingsMP.exe</LocalFileName>
+              <LocalFileName>_build\BackupSettingsMP.exe</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{b1a3c8d8-398b-401e-a2bd-69d955ccf754}-BackupSettingsMP.exe</ZipFileName>
               <DestinationFilename>%Plugins%\process\BackupSettingsMP.exe</DestinationFilename>
             </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="PlatformTarget_x64">
               <Param1 />
               <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\BackupSettings\BackupSettingsMP.exe\BackupSettingsMP.exe\bin\x64\Release\BackupSettingsMP.exe</LocalFileName>
+              <LocalFileName>_build\BackupSettingsMP.exe</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{cc75cdf2-a904-4c0a-90f3-d082f18af99d}-BackupSettingsMP.exe</ZipFileName>
               <DestinationFilename>%Plugins%\process\BackupSettingsMP.exe</DestinationFilename>
             </FileItem>
@@ -51,21 +51,21 @@
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
               <Param1 />
               <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\BackupSettings\BackupSettingsTV\BackupSettingsTV\bin\Release\BackupSettingsTV.dll</LocalFileName>
+              <LocalFileName>_build\BackupSettingsTV.dll</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{aef2419c-40fa-465c-ad67-16ea08f9b70a}-BackupSettingsTV.dll</ZipFileName>
               <DestinationFilename>%TvServerPlugins%\BackupSettingsTV.dll</DestinationFilename>
             </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="PlatformTarget_x86">
               <Param1 />
               <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\BackupSettings\RestartSetupTV\RestartSetupTV\bin\x86\Release\RestartSetupTV.exe</LocalFileName>
+              <LocalFileName>_build\RestartSetupTV.exe</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{df1efc0e-24d9-434e-bbdb-9a7ea9c6c854}-RestartSetupTV.exe</ZipFileName>
               <DestinationFilename>%TvServerBase%\BackupSettings\RestartSetupTV.exe</DestinationFilename>
             </FileItem>
             <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="PlatformTarget_x64">
               <Param1 />
               <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\BackupSettings\RestartSetupTV\RestartSetupTV\bin\x64\Release\RestartSetupTV.exe</LocalFileName>
+              <LocalFileName>_build\RestartSetupTV.exe</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{d0c11ecb-748f-4d1b-a32e-0662fb95f884}-RestartSetupTV.exe</ZipFileName>
               <DestinationFilename>%TvServerBase%\BackupSettings\RestartSetupTV.exe</DestinationFilename>
             </FileItem>
@@ -393,21 +393,21 @@ http://www.team-mediaportal.com/components/com_mtree/img/listings/m/1396.jpg</Va
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
         <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>..\BackupSettings\BackupSettingsMP\BackupSettingsMP\bin\Release\BackupSettingsMP.dll</LocalFileName>
+        <LocalFileName>_build\BackupSettingsMP.dll</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{3d124a81-3ac7-4ea8-bc9d-cc7269a5d00f}-BackupSettingsMP.dll</ZipFileName>
         <DestinationFilename>%Plugins%\process\BackupSettingsMP.dll</DestinationFilename>
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
         <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>..\BackupSettings\BackupSettingsMP.exe\BackupSettingsMP.exe\bin\x86\Release\BackupSettingsMP.exe</LocalFileName>
+        <LocalFileName>_build\BackupSettingsMP.exe</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{b1a3c8d8-398b-401e-a2bd-69d955ccf754}-BackupSettingsMP.exe</ZipFileName>
         <DestinationFilename>%Plugins%\process\BackupSettingsMP.exe</DestinationFilename>
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
         <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>..\BackupSettings\BackupSettingsMP.exe\BackupSettingsMP.exe\bin\x64\Release\BackupSettingsMP.exe</LocalFileName>
+        <LocalFileName>_build\BackupSettingsMP.exe</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{cc75cdf2-a904-4c0a-90f3-d082f18af99d}-BackupSettingsMP.exe</ZipFileName>
         <DestinationFilename>%Plugins%\process\BackupSettingsMP.exe</DestinationFilename>
       </FileItem>
@@ -421,21 +421,21 @@ http://www.team-mediaportal.com/components/com_mtree/img/listings/m/1396.jpg</Va
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
         <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>..\BackupSettings\BackupSettingsTV\BackupSettingsTV\bin\Release\BackupSettingsTV.dll</LocalFileName>
+        <LocalFileName>_build\BackupSettingsTV.dll</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{aef2419c-40fa-465c-ad67-16ea08f9b70a}-BackupSettingsTV.dll</ZipFileName>
         <DestinationFilename>%TvServerPlugins%\BackupSettingsTV.dll</DestinationFilename>
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
         <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>..\BackupSettings\RestartSetupTV\RestartSetupTV\bin\x86\Release\RestartSetupTV.exe</LocalFileName>
+        <LocalFileName>_build\RestartSetupTV.exe</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{df1efc0e-24d9-434e-bbdb-9a7ea9c6c854}-RestartSetupTV.exe</ZipFileName>
         <DestinationFilename>%TvServerBase%\BackupSettings\RestartSetupTV.exe</DestinationFilename>
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true" Condition="None">
         <Param1 />
         <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>..\BackupSettings\RestartSetupTV\RestartSetupTV\bin\x64\Release\RestartSetupTV.exe</LocalFileName>
+        <LocalFileName>_build\RestartSetupTV.exe</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{d0c11ecb-748f-4d1b-a32e-0662fb95f884}-RestartSetupTV.exe</ZipFileName>
         <DestinationFilename>%TvServerBase%\BackupSettings\RestartSetupTV.exe</DestinationFilename>
       </FileItem>

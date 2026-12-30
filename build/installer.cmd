@@ -13,8 +13,21 @@ IF "%programfiles(x86)%XXX"=="XXX" GOTO 32BIT
 
 IF NOT EXIST "%PROGS%\Team MediaPortal\MediaPortal\" SET PROGS=C:
 
+:: Stage freshly built binaries for the xmp2 package definition
+SET ROOT=..\BackupSettings
+FOR %%F IN (BackupSettingsMP.dll BackupSettingsMP.exe BackupSettingsTV.dll RestartSetupTV.exe) DO (
+  FOR %%P IN (Release x86\Release x64\Release) DO (
+    IF EXIST "%ROOT%\%%~nF\%%~nF\bin\%%P\%%F" COPY /Y "%ROOT%\%%~nF\%%~nF\bin\%%P\%%F" ..\MPEI\_build\%%F >NUL
+  )
+)
+
 :: Get version from DLL
-FOR /F "tokens=*" %%i IN ('..\Tools\Tools\sigcheck.exe /accepteula /nobanner /n "..\BackupSettings\BackupSettingsMP\BackupSettingsMP\bin\Release\BackupSettingsMP.dll"') DO (SET version=%%i)
+SET DLL=
+FOR %%P IN (Release x86\Release x64\Release) DO (
+  IF EXIST "%ROOT%\BackupSettingsMP\BackupSettingsMP\bin\%%P\BackupSettingsMP.dll" SET DLL=%ROOT%\BackupSettingsMP\BackupSettingsMP\bin\%%P\BackupSettingsMP.dll
+)
+IF NOT DEFINED DLL SET DLL=..\MPEI\_build\BackupSettingsMP.dll
+FOR /F "tokens=*" %%i IN ('..\Tools\Tools\sigcheck.exe /accepteula /nobanner /n "%DLL%"') DO (SET version=%%i)
 
 :: Temp xmp2 file
 COPY ..\MPEI\BackupSettings.xmp2 ..\MPEI\BackupSettingsTemp.xmp2
